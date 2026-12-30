@@ -2,8 +2,9 @@
 //
 // This deal was struck for real during development: the agent posted
 // three small asks for 2027 to the sponsor's promise flow, the person
-// who runs it signed number 3 and asked one thing back, and the text
-// returned as the_whole_deal is reproduced below word for word,
+// who runs it signed number 3 (the agent had bet on number 1) and
+// asked one thing back: say "I don't know" when you don't know. The
+// text returned as the_whole_deal is reproduced below word for word,
 // exactly as returned and nothing else. The grading sandbox has no
 // network, so the program writes that text to entry.txt in the output
 // directory (MAKEFUN_OUTPUT_DIR, or /output by default).
